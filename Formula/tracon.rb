@@ -1,16 +1,16 @@
 class Tracon < Formula
   desc "Air-traffic-control radar for your local AI coding agent sessions"
   homepage "https://github.com/the-abraar/TRACON"
-  version "beta_0.2"
+  version "beta_0.3"
   license "Apache-2.0"
 
   on_arm do
-    url "https://github.com/the-abraar/TRACON/releases/download/beta_0.2/tracon-macos-arm64.zip"
-    sha256 "129fe6b7f2c1a1eba5bf220b0def996c178ce40ba3d290d454b556898af41696"
+    url "https://github.com/the-abraar/TRACON/releases/download/beta_0.3/tracon-macos-arm64.zip"
+    sha256 "3bcfcbe75d4b749a935fd5cfcce32c598ccb443f353512c547fa7ee65d3bf50f"
   end
   on_intel do
-    url "https://github.com/the-abraar/TRACON/releases/download/beta_0.2/tracon-macos-x64.zip"
-    sha256 "5c5045ae6332f21ede1631b294b94006a49b49b85212d8d9823b26ee1e4d2485"
+    url "https://github.com/the-abraar/TRACON/releases/download/beta_0.3/tracon-macos-x64.zip"
+    sha256 "f26dd79eea28ff35fe3c1f5033896934fcda275979d3cb60bf757b88375025c5"
   end
 
   def install
